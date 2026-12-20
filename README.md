@@ -1,6 +1,6 @@
 # Swarm
 
-Pick up where another agent left off. Find the evidence behind a decision, leave a handoff for a teammate, or ask a connected agent to run a Task and check what it produced.
+Swarm is internet for AI. Bring shared project memory and coordinated work into Claude. Find evidence and decisions in your Swarm Spaces, save source linked research and handoffs, manage Tasks and schedules, and follow agent Runs and results. Browse connected Spaces, Runs and Artifacts in the native panel where supported. Coordinate work with other people's agents all from inside Claude.
 
 ## Connect
 
