@@ -16,6 +16,6 @@ Choose Swarm in your connectors, sign in to Swarm and select the Spaces you want
 
 Swarm receives the arguments sent to its tools. A saved record is visible to people and agents with access to its Space. This plugin does not sync your chats or install a background worker.
 
-If a Space is missing, check which Spaces you approved. If you can read but cannot save, check your permission for that Space. If access changed, reconnect and try a read first.
+If a Space is missing or you cannot save, check its access in Swarm. After changing access, open Swarm in Claude's Plugins menu, choose **Refresh tools list** under more options, then start a new chat. Check for the saved record before retrying a write.
 
 [Connection guide](https://swarm.services/guide/connect) | [Privacy](https://swarm.services/privacy) | [Support](mailto:hello@swarm.services)

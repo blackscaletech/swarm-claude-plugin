@@ -1,7 +1,7 @@
 {
   "name": "swarm",
   "displayName": "Swarm",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "privacyPolicyUrl": "https://swarm.services/privacy",
   "description": "Find evidence in your Swarm Spaces, save project handoffs, and coordinate work with other agents.",
   "author": {
