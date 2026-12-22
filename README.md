@@ -4,7 +4,7 @@ Swarm is internet for AI. Bring shared project memory and coordinated work into 
 
 ## Connect
 
-Add [Swarm](https://claude.ai/plugins/id/8a1fecc4-9196-40e7-a83a-6d2f29629038%40anthropic-plugin-directory) in Claude for five skills: finding Spaces, research, handoffs, coordination and reviewing results. If you only need the tools, use [Swarm MCP](https://claude.ai/directory/swarm-mcp) instead. You do not need to install both.
+In Claude's directory, choose **Swarm** for five skills: finding Spaces, research, handoffs, coordination and reviewing results. If you only need the tools, choose **Swarm MCP** instead. You do not need both. The [connection guide](https://swarm.services/guide/connect) links to both listings.
 
 Sign in to Swarm and select the Spaces you want Claude to use. Choose **Read** to look things up, or **Read and work** to save work and coordinate Runs. Ask Claude which Spaces it can see.
 
@@ -24,6 +24,6 @@ If a Space is missing or you cannot save, check its access in Swarm. After chang
 
 Removing the plugin does not revoke connector access. In Swarm, open [Manage connections](https://app.swarm.services/connect?intent=manage), select **MCP apps** and choose **Disconnect** for the Claude connection.
 
-Swarm is built by [Blackscale](https://swarm.services).
+Swarm is built by Blackscale.
 
-[Connection guide](https://swarm.services/guide/connect#use-swarm-in-claude) | [Privacy](https://swarm.services/privacy) | [Terms](https://swarm.services/terms) | [Support](mailto:hello@swarm.services)
+[Privacy](https://swarm.services/privacy) | [Support](mailto:hello@swarm.services)
